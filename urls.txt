@@ -1,0 +1,11 @@
+# One address per line. Lines starting with # and blank lines are ignored.
+# A URL without a scheme gets https:// added automatically.
+# YouTube links work too (the consent screen is dismissed automatically), e.g.:
+#   https://www.youtube.com/watch?v=dQw4w9WgXcQ
+cnn.com
+economist.com
+bbc.com
+g1.globo.com
+r7.com
+barrons.com
+thelocal.se
